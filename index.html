@@ -2314,6 +2314,230 @@ body.stb-hide-toolbar #inlineExpandBtn {
 .stb-win-right .stb-btn { margin-left: 6px; }
 .ml-top > * { margin-right: 8px; }
 
+
+/* === FULL DISHTV DARK-GLASS TV LOOK FOR ALL SETTINGS & DASHBOARD MANAGER === */
+#settingsPage, #svAdminPage, #svContentSourcesPage, #myChannelsPage,
+#dataUsagePage, #contentLangPage, #filterPage, #svCatalogPage,
+#svMapPage, #svProxyPage, #svSyncPage, #svPassGate, #svParentalDialog,
+#dmPage {
+  background: rgba(12, 14, 18, 0.98) !important;
+  color: #ffffff !important;
+  z-index: 9500 !important;
+}
+#settingsPage .settings-header, #svAdminPage .settings-header,
+#svContentSourcesPage .settings-header, #myChannelsPage .settings-header,
+#dataUsagePage .settings-header, #contentLangPage .settings-header,
+#filterPage .filter-header, #dmPage .dm-top {
+  background: -webkit-linear-gradient(top, #3b2312 0%, #151820 100%) !important;
+  background: linear-gradient(180deg, #3b2312 0%, #151820 100%) !important;
+  border-bottom: 2px solid #EC7A2B !important;
+  color: #ffffff !important;
+  padding: 12px 20px !important;
+  height: auto !important;
+  min-height: 60px !important;
+}
+#settingsPage .settings-title, #svAdminPage .settings-title,
+#svContentSourcesPage .settings-title, #myChannelsPage .settings-title,
+#dataUsagePage .settings-title, #contentLangPage .settings-title,
+#filterPage .settings-title, #dmPage .dm-top h2 {
+  color: #ffffff !important;
+  font-size: 20px !important;
+  font-weight: 800 !important;
+}
+#settingsPage .back-btn, #svAdminPage .back-btn, #svContentSourcesPage .back-btn,
+#myChannelsPage .back-btn, #dataUsagePage .back-btn, #contentLangPage .back-btn,
+#filterPage .back-btn, #dmPage #dmBack {
+  background: #232834 !important;
+  color: #FFA24D !important;
+  border: 1px solid #EC7A2B !important;
+  border-radius: 8px !important;
+  width: auto !important;
+  min-width: 44px !important;
+  height: 38px !important;
+  padding: 0 12px !important;
+}
+#settingsPage .settings-list, #svAdminPage .settings-list,
+#svContentSourcesPage .settings-list, #myChannelsPage .settings-list,
+#dataUsagePage .settings-list, #contentLangPage .settings-list {
+  background: transparent !important;
+  padding: 12px 20px 30px !important;
+  max-width: 1020px;
+  width: 100%;
+  margin: 0 auto;
+}
+#settingsPage .settings-item, #svAdminPage .settings-item,
+#svContentSourcesPage .settings-item {
+  background: #171b24 !important;
+  border: 1px solid #2b3242 !important;
+  border-radius: 10px !important;
+  padding: 14px 16px !important;
+  margin-bottom: 8px !important;
+  color: #ffffff !important;
+}
+#settingsPage .settings-item-left, #svAdminPage .settings-item-left,
+#svContentSourcesPage .settings-item-left {
+  color: #ffffff !important;
+  font-weight: 700 !important;
+}
+#settingsPage .settings-item-left svg, #svAdminPage .settings-item-left svg {
+  fill: #FFA24D !important;
+}
+#settingsPage .settings-item-right, #svAdminPage .settings-item-right {
+  color: #FFA24D !important;
+  font-weight: 700 !important;
+}
+/* DishTV Tabs inside #settingsPage */
+.stb-set-tabs {
+  display: -webkit-flex;
+  display: flex;
+  -webkit-flex-wrap: wrap;
+  flex-wrap: wrap;
+  padding: 10px 20px;
+  background: #11141b;
+  border-bottom: 1px solid #2b3242;
+  max-width: 1020px;
+  width: 100%;
+  margin: 0 auto;
+}
+.stb-set-tab {
+  background: #1c212c;
+  color: #cbd5e1;
+  border: 1px solid #323a4b;
+  border-radius: 8px;
+  padding: 8px 14px;
+  margin: 3px 6px 3px 0;
+  font-size: 13px;
+  font-weight: 800;
+  cursor: pointer;
+}
+.stb-set-tab.active {
+  background: #EC7A2B;
+  border-color: #FFD200;
+  color: #ffffff;
+}
+.stb-settings-card {
+  margin: 8px 0 14px !important;
+  background: #161a23 !important;
+  border: 1px solid #EC7A2B !important;
+  border-radius: 12px !important;
+  padding: 14px 16px !important;
+  color: #ffffff !important;
+}
+.stb-settings-card h3 {
+  color: #FFA24D !important;
+  font-size: 16px !important;
+  margin-bottom: 10px !important;
+}
+.stb-pref-row {
+  border-top: 1px solid #262c3a !important;
+  padding: 10px 0 !important;
+}
+.stb-pref-label { color: #ffffff !important; }
+.stb-pref-sub { color: #94a3b8 !important; }
+.stb-pref-btn {
+  background: #222834 !important;
+  border: 1px solid #3c4558 !important;
+  color: #e2e8f0 !important;
+}
+.stb-pref-btn.active {
+  background: #EC7A2B !important;
+  border-color: #FFD200 !important;
+  color: #ffffff !important;
+}
+.stb-pref-btn.danger {
+  background: #3b131d !important;
+  border-color: #e11d48 !important;
+  color: #fda4af !important;
+}
+/* Dark inputs/selects inside Settings & Sub-pages */
+#settingsPage input, #settingsPage select, #settingsPage textarea,
+#myChannelsPage input, #myChannelsPage select,
+#dataUsagePage input, #dataUsagePage select,
+#dmPage input, #dmPage select,
+#svAdminPage input, #svAdminPage select {
+  background: #0e1117 !important;
+  color: #ffffff !important;
+  border: 1px solid #3c4558 !important;
+  border-radius: 8px !important;
+}
+/* Dashboard Manager (#dmPage) DishTV TV Look */
+#dmPage .dm-seg {
+  background: #11141b !important;
+  border-bottom: 1px solid #2b3242 !important;
+  padding: 10px 18px !important;
+}
+#dmPage .dm-seg button {
+  background: #1c212c !important;
+  color: #cbd5e1 !important;
+  border: 1px solid #323a4b !important;
+  border-radius: 8px !important;
+  margin-right: 6px !important;
+  font-weight: 800 !important;
+}
+#dmPage .dm-seg button.on {
+  background: #EC7A2B !important;
+  border-color: #FFD200 !important;
+  color: #ffffff !important;
+}
+#dmPage .dm-seg button[data-s="nav"] { display: none !important; }
+#dmPage #dmBody {
+  background: transparent !important;
+  color: #ffffff !important;
+  padding: 14px 20px !important;
+}
+#dmPage .dm-card, #dmPage .dm-row, #dmPage .dm-item {
+  background: #171b24 !important;
+  border: 1px solid #2b3242 !important;
+  color: #ffffff !important;
+  border-radius: 10px !important;
+}
+#dmPage button:not(.dm-seg button):not(#dmBack) {
+  background: #232834 !important;
+  color: #ffffff !important;
+  border: 1px solid #3c4558 !important;
+  border-radius: 7px !important;
+}
+#dmPage button.on, #dmPage button.primary {
+  background: #EC7A2B !important;
+  border-color: #FFD200 !important;
+}
+/* Filter / Content Language dark TV look */
+#filterPage .filter-content, #contentLangPage .filter-content,
+#filterPage .filter-footer, #contentLangPage .filter-footer {
+  background: #12151d !important;
+  color: #ffffff !important;
+  border-color: #2b3242 !important;
+}
+#filterPage .filter-chip, #contentLangPage .filter-chip {
+  background: #1c212c !important;
+  border-color: #3c4558 !important;
+  color: #e2e8f0 !important;
+}
+#filterPage .filter-chip.active, #contentLangPage .filter-chip.active {
+  background: #EC7A2B !important;
+  border-color: #FFD200 !important;
+  color: #ffffff !important;
+}
+/* Channel Logos clean containment everywhere */
+.channel-logo-box img, .ml-rlogo img, .osd-logo-box img, .epg-cell-ch img {
+  max-width: 92% !important;
+  max-height: 92% !important;
+  object-fit: contain !important;
+}
+.stb-logo-fallback {
+  display: -webkit-flex;
+  display: flex;
+  -webkit-align-items: center;
+  align-items: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  font-weight: 900;
+  color: #FFA24D;
+  letter-spacing: 0.5px;
+}
+
 /* Remote D-Pad Focus Ring */
 .stb-dpad-focus,
 .menu-tile:focus,
@@ -2672,6 +2896,7 @@ body.stb-hide-toolbar #inlineExpandBtn {
 
 /* Top-Right Corner Badge */
 #topCornerBadge {
+  display: none !important;
   position: fixed;
   top: 16px;
   right: 20px;
@@ -2983,12 +3208,15 @@ body.stb-hide-toolbar #inlineExpandBtn {
   overflow-y: auto;
 }
 .menu-tile-wrap {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(180px, 260px));
-  gap: 18px;
-  justify-content: center;
+  display: -webkit-flex;
+  display: flex;
+  -webkit-flex-wrap: wrap;
+  flex-wrap: wrap;
+  -webkit-justify-content: space-between;
+  justify-content: space-between;
   width: 100%;
-  max-width: 840px;
+  max-width: 880px;
+  margin: 0 auto;
 }
 .menu-tile {
   width: 31.8%;
@@ -3001,7 +3229,7 @@ body.stb-hide-toolbar #inlineExpandBtn {
   cursor: pointer;
   transition: transform 0.14s ease, border-color 0.14s ease, background 0.14s ease;
 }
-.menu-tile:hover, .menu-tile.dpad-focus {
+.menu-tile:hover, .menu-tile.dpad-focus, .menu-tile.stb-dpad-focus {
   background: linear-gradient(180deg, #EC7A2B 0%, #b95a25 100%) !important;
   border-color: #FFD200 !important;
   transform: translateY(-3px);
@@ -3638,11 +3866,42 @@ function saveChannelsToCache(channelArray, url) {
     return false;
   }
 }
+var SV_ORDER=['Music','Movies','Entertainment','News','Documentary','Travel','Information','Kids','Sports','General','Others'];
+var SV_MAP=[
+  ['Kids',/kids|animation|cartoon/],
+  ['News',/news/],
+  ['Movies',/movie|classic|cinema/],
+  ['Music',/music/],
+  ['Sports',/sport/],
+  ['Documentary',/documentar|documentry|culture/],
+  ['Travel',/travel|outdoor/],
+  ['Entertainment',/entertainment|comedy|family|lifestyle|cooking|series/],
+  ['Information',/information|infotainment|education|science|business|weather|legislative/],
+  ['General',/general/]
+];
+function svCatName(g){
+  var s=String(g||'').toLowerCase();
+  for(var i=0;i<SV_MAP.length;i++)if(SV_MAP[i][1].test(s))return SV_MAP[i][0];
+  return 'Others';
+}
+function svCatSort(a,b){
+  var i=SV_ORDER.indexOf(a),j=SV_ORDER.indexOf(b);
+  return (i<0?99:i)-(j<0?99:j)||String(a).localeCompare(String(b));
+}
+try{if(!localStorage.getItem('sv_cat_v2')){localStorage.removeItem('iptv_cached_channels');localStorage.removeItem('santv_custom_channel_numbers_v1');localStorage.setItem('sv_cat_v2','1');}}catch(e){}
+function svMergeCat(list){
+  for(var i=(list||[]).length-1;i>=0;i--){var x=list[i];if(x&&/religio|devotion/i.test((x.group||'')+' '+(x.svOrigGroup||'')))list.splice(i,1);}
+  (list||[]).forEach(function(c){
+    if(!c)return;
+    c.group=c.svOrigGroup=svCatName(c.svOrigGroup||c.group);
+  });
+  return list;
+}
 function loadChannelsFromCache() {
   try {
     var cached = localStorage.getItem(CACHE_KEY_CHANNELS);
     if (cached) {
-      var parsed = JSON.parse(cached);
+      var parsed = svMergeCat(JSON.parse(cached));
       if (parsed && parsed.length > 0) {
         console.log('Loaded from cache:', parsed.length);
         return parsed;
@@ -3901,7 +4160,6 @@ function buildAutoFilters(list) {
     rawLangs.forEach(function (v) {
       return languages.set(v.toLowerCase(), v);
     });
-    if (inferred.category) categories.set(inferred.category.toLowerCase(), inferred.category);
     if (inferred.language) {
       var pretty = inferred.language.charAt(0).toUpperCase() + inferred.language.slice(1);
       languages.set(inferred.language.toLowerCase(), pretty);
@@ -3915,9 +4173,7 @@ function buildAutoFilters(list) {
     var key = v.toLowerCase();
     if (!languages.has(key)) languages.set(key, v);
   });
-  filterCategories = _toConsumableArray(categories.values()).sort(function (a, b) {
-    return a.localeCompare(b);
-  });
+  filterCategories = _toConsumableArray(categories.values()).sort(svCatSort);
   filterLanguages = _toConsumableArray(languages.values()).sort(function (a, b) {
     return a.localeCompare(b);
   });
@@ -4316,7 +4572,7 @@ function parseM3U(data) {
   } finally {
     _iterator.f();
   }
-  return parsedChannels;
+  return svMergeCat(parsedChannels);
 }
 function fetchPlaylist(_x2) {
   return _fetchPlaylist.apply(this, arguments);
@@ -5108,6 +5364,9 @@ function initInlineVideo(url) {
       if (token !== playToken) return;
       armWatchdog(mode, 'video');
       showQualityOptions(h.levels);
+      var cap = -1;
+      (h.levels || []).forEach(function (l, i) { if (!l.height || l.height <= 1080) cap = i; });
+      h.autoLevelCapping = cap;
       tryPlay(token);
     });
     h.on(Hls.Events.ERROR, function (event, data) {
@@ -6420,6 +6679,7 @@ function setOptionGroup(groupId, value) {
   });
 }
 function applyDisplaySettings() {
+  displaySettings.ratio = 'stretch';
   var q = displaySettings.quality;
   var r = displaySettings.ratio;
   inlineVideo.classList.remove('display-standard', 'display-vivid', 'display-cinema', 'ratio-auto', 'ratio-fit', 'ratio-full', 'ratio-stretch', 'ratio-169', 'ratio-43');
@@ -7764,9 +8024,13 @@ function _arrayWithHoles(arr) { if (Array.isArray(arr)) return arr; }
     })) list.forEach(function (c) {
       c.svHide = isHttp(c);
     });
+    groups.forEach(function (mem) {
+      mem.sort(function (a, b) { return String(a.name || '').localeCompare(String(b.name || '')); });
+    });
+    var svSeq = {};
     if (cfg.autoNum) {
       var _ref3;
-      var flat = (_ref3 = []).concat.apply(_ref3, _toConsumableArray(groups.values()));
+      var flat = (_ref3 = []).concat.apply(_ref3, _toConsumableArray(groups.values()).sort(function (a, b) { return svCatSort(a[0].svCat, b[0].svCat); }));
       if (flat.length === list.length) for (var i = 0; i < flat.length; i++) list[i] = flat[i];
     }
     var maxSaved = 0;
@@ -7781,8 +8045,11 @@ function _arrayWithHoles(arr) { if (Array.isArray(arr)) return arr; }
       }
       var k = chKey(c);
       var n = Number(nums[k]) || Number(c.svNum) || 0;
-      if (!n && cfg.autoNum) {
-        n = ++maxSaved;
+      var at = SV_ORDER.indexOf(c.svCat);
+      if (at >= 0) {
+        var s = svSeq[c.svCat] || 0;
+        svSeq[c.svCat] = s + 1;
+        n = (at + 1) * 100 + s % 100 + Math.floor(s / 100) * 2000;
         nums[k] = n;
       }
       if (n) {
@@ -7841,9 +8108,7 @@ function _arrayWithHoles(arr) { if (Array.isArray(arr)) return arr; }
       try {
         filterCategories = window.svCatStats.map(function (s) {
           return s.name;
-        }).sort(function (a, b) {
-          return a.localeCompare(b);
-        });
+        }).sort(svCatSort);
         renderAutoFilterChips();
       } catch (e) {}
     }
@@ -11988,7 +12253,7 @@ function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input ==
           name: name,
           country: countryName(meta.country),
           language: splitMeta(meta.language).map(languageName).join(', ') || 'Unknown',
-          category: splitMeta(meta.category).join(' / ') || 'Uncategorized',
+          category: svMergeCat([{group: splitMeta(meta.category).join(';')}])[0].group || 'Uncategorized',
           url: line
         }));
         meta = null;
@@ -12022,7 +12287,7 @@ function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input ==
   function filtered() {
     var f = filters();
     return records.filter(function (c) {
-      return (!f.country || c.country === f.country) && (!f.language || c.language.split(', ').includes(f.language) || c.language === f.language) && (!f.category || c.category === f.category) && (!f.q || (c.name + ' ' + c.channelId).toLowerCase().includes(f.q));
+      return (!f.country || c.country === f.country) && (!f.language || c.language.split(', ').includes(f.language) || c.language === f.language) && (!f.category || c.category.split(' / ').indexOf(f.category) >= 0) && (!f.q || (c.name + ' ' + c.channelId).toLowerCase().includes(f.q));
     });
   }
   function card(c, i) {
@@ -12088,9 +12353,7 @@ function _toPrimitive(input, hint) { if (_typeof(input) !== "object" || input ==
             fillSelect('svCatLanguage', unique(records.flatMap(function (c) {
               return c.language.split(', ');
             })), 'All languages');
-            fillSelect('svCatCategory', unique(records.map(function (c) {
-              return c.category;
-            })), 'All categories');
+            fillSelect('svCatCategory', unique([].concat.apply([], records.map(function (c) { return c.category.split(' / '); }))), 'All categories');
             $('svCatSearch').value = '';
             render(true);
             status('Loaded ' + records.length.toLocaleString() + ' channels successfully. Select channels and tap “Add selected to SanTV”.');
@@ -15094,11 +15357,11 @@ function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len 
       </div>
     </div>
     <div class="osd-keys">
-      <span>P+/P- Channel &nbsp;|&nbsp; 0-9 Dial &nbsp;|&nbsp; LEFT Mini List &nbsp;|&nbsp; OK Menu &nbsp;|&nbsp; RIGHT Quick Settings</span>
+      <span>P+/P- Channel &nbsp;|&nbsp; 0-9 Dial &nbsp;|&nbsp; LEFT Settings &nbsp;|&nbsp; OK Menu &nbsp;|&nbsp; RIGHT Mini List</span>
       <div class="osd-quick-actions">
-        <button type="button" class="osd-qbtn" onclick="openMiniList()">&#9664; List</button>
+        <button type="button" class="osd-qbtn" onclick="openMiniList()">&#9654; List</button>
         <button type="button" class="osd-qbtn" onclick="openMenuOverlay()">&#9776; Menu</button>
-        <button type="button" class="osd-qbtn" onclick="openAudioLangModal()">&#9881; Quick Settings</button>
+        <button type="button" class="osd-qbtn" onclick="openAudioLangModal()">&#9881; Settings</button>
         <button type="button" class="osd-qbtn" onclick="openChannelList()">&#128250; All Channels</button>
         <button type="button" class="osd-qbtn" onclick="openEpgGuide()">&#128197; Guide</button>
         <button type="button" class="osd-qbtn" id="osdFsBtn" onclick="svToggleFs()">&#9974; Fullscreen</button>
@@ -15175,35 +15438,37 @@ function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len 
     </div>
     <div class="win-body">
       <div class="menu-tile-wrap" id="mainMenuGrid">
-        <div class="menu-tile dpad-item" tabindex="0" onclick="openEpgGuide()">
-          <div class="tile-icon"><svg viewBox="0 0 48 48"><rect x="5" y="8" width="38" height="32" rx="3"/><path d="M5 18h38M17 18v22M17 29h26"/></svg></div>
-          <div class="tile-title">Live Program Guide</div>
-          <div class="tile-desc">EPG Now / Next &amp; Reminders</div>
-        </div>
-        <div class="menu-tile dpad-item" tabindex="0" onclick="openChannelList()">
-          <div class="tile-icon"><svg viewBox="0 0 48 48"><rect x="5" y="9" width="38" height="26" rx="3"/><path d="M15 42h18M24 35v7"/><circle cx="20" cy="22" r="5"/><path d="M28 28l8-10"/></svg></div>
-          <div class="tile-title">Channel List &amp; Search</div>
-          <div class="tile-desc">All Genres, Tabs &amp; Search</div>
-        </div>
-        <div class="menu-tile dpad-item" tabindex="0" onclick="openFavoritesOnly()">
-          <div class="tile-icon"><svg viewBox="0 0 48 48"><path d="M24 41C7 28 8 12 18 12c4 0 6 3 6 5 0-2 2-5 6-5 10 0 11 16-6 29z"/></svg></div>
-          <div class="tile-title">Favorites Manager</div>
-          <div class="tile-desc">Saved &hearts; Channels &amp; Recents</div>
-        </div>
         <div class="menu-tile dpad-item" tabindex="0" onclick="openStbSettings()">
           <div class="tile-icon"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="7"/><path d="M24 4v8M24 36v8M4 24h8M36 24h8M10 10l6 6M32 32l6 6M38 10l-6 6M16 32l-6 6"/></svg></div>
-          <div class="tile-title">Settings &amp; Admin</div>
-          <div class="tile-desc">Playlists, My Channels, Sync &amp; Dash</div>
+          <div class="tile-title">My SanTv</div>
         </div>
         <div class="menu-tile dpad-item" tabindex="0" onclick="openStbAutoScan()">
           <div class="tile-icon"><svg viewBox="0 0 48 48"><path d="M8 12c0 16 10 26 26 28z"/><path d="M21 27l16-16"/><circle cx="38" cy="10" r="2.5"/><path d="M30 6c6 0 12 6 12 12"/></svg></div>
-          <div class="tile-title">Signal &amp; Auto Scan</div>
-          <div class="tile-desc">Channel Scan &amp; Health Check</div>
+          <div class="tile-title">Signal Strength</div>
         </div>
-        <div class="menu-tile dpad-item" tabindex="0" onclick="openStbPreferences()">
+        <div class="menu-tile dpad-item" tabindex="0" onclick="openChannelList()">
+          <div class="tile-icon"><svg viewBox="0 0 48 48"><rect x="5" y="9" width="38" height="26" rx="3"/><path d="M15 42h18M24 35v7"/><circle cx="20" cy="22" r="5"/><path d="M28 28l8-10"/></svg></div>
+          <div class="tile-title">Channel Search</div>
+        </div>
+        <div class="menu-tile dpad-item" tabindex="0" onclick="svOpenLock()">
           <div class="tile-icon"><svg viewBox="0 0 48 48"><rect x="8" y="8" width="32" height="22" rx="3"/><path d="M16 38h16M24 30v8M16 19h16M24 14v10"/></svg></div>
-          <div class="tile-title">STB Display, Lock &amp; Reset</div>
-          <div class="tile-desc">Fullscreen, OSD, Stream Filter &amp; Backup</div>
+          <div class="tile-title">Parental Lock</div>
+        </div>
+        <div class="menu-tile dpad-item" tabindex="0" onclick="openFavoritesOnly()">
+          <div class="tile-icon"><svg viewBox="0 0 48 48"><path d="M24 41C7 28 8 12 18 12c4 0 6 3 6 5 0-2 2-5 6-5 10 0 11 16-6 29z"/></svg></div>
+          <div class="tile-title">Favorites</div>
+        </div>
+        <div class="menu-tile dpad-item" tabindex="0" onclick="closeMenuOverlay();openAudioLangModal()">
+          <div class="tile-icon"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="7"/><path d="M24 4v8M24 36v8M4 24h8M36 24h8M10 10l6 6M32 32l6 6M38 10l-6 6M16 32l-6 6"/></svg></div>
+          <div class="tile-title">Audio Video Settings</div>
+        </div>
+        <div class="menu-tile dpad-item" tabindex="0" onclick="openEpgGuide()">
+          <div class="tile-icon"><svg viewBox="0 0 48 48"><rect x="5" y="8" width="38" height="32" rx="3"/><path d="M5 18h38M17 18v22M17 29h26"/></svg></div>
+          <div class="tile-title">Program Guide</div>
+        </div>
+        <div class="menu-tile dpad-item" tabindex="0" onclick="closeMenuOverlay();loadPlaylists(getSavedUrls(),true,false)">
+          <div class="tile-icon"><svg viewBox="0 0 48 48"><path d="M8 12c0 16 10 26 26 28z"/><path d="M21 27l16-16"/><circle cx="38" cy="10" r="2.5"/><path d="M30 6c6 0 12 6 12 12"/></svg></div>
+          <div class="tile-title">Playlist Update</div>
         </div>
       </div>
     </div>
@@ -15278,6 +15543,17 @@ function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len 
       }[c];
     });
   };
+  window.__stbLogoErr = function (img) {
+    img.style.display = 'none';
+    if (img.nextElementSibling) img.nextElementSibling.style.display = 'flex';
+  };
+  function stbLogoHtml(ch) {
+    var abbr = ch && ch.name ? String(ch.name).replace(/[^a-zA-Z0-9]/g, '').slice(0, 3).toUpperCase() || 'TV' : 'TV';
+    if (ch && ch.logo) {
+      return '<img src="' + esc(ch.logo) + '" alt="" onerror="window.__stbLogoErr(this)">' + '<span class="stb-logo-fallback" style="display:none;">' + esc(abbr) + '</span>';
+    }
+    return '<span class="stb-logo-fallback">' + esc(abbr) + '</span>';
+  }
   var allCh = function allCh() {
     return typeof channels !== 'undefined' && Array.isArray(channels) ? channels : [];
   };
@@ -15398,14 +15674,12 @@ function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len 
     if ($('osdLangText')) $('osdLangText').textContent = ch && (ch.filterLanguage || ch.language) || 'All';
     var lb = $('osdLogoBox');
     if (lb) {
-      if (ch && ch.logo) {
-        if (lb.dataset.src !== ch.logo) {
-          lb.dataset.src = ch.logo;
-          lb.innerHTML = '<img src="' + esc(ch.logo) + '" alt="" onerror="this.parentElement.textContent=\'TV\'">';
-        }
-      } else {
-        lb.dataset.src = '';
-        lb.textContent = (name || 'TV').slice(0, 4).toUpperCase();
+      var key = ch && ch.logo || name;
+      if (lb.dataset.src !== key) {
+        lb.dataset.src = key;
+        lb.innerHTML = stbLogoHtml(ch || {
+          name: name
+        });
       }
     }
     var fav = ch && typeof favouriteChannels !== 'undefined' && favouriteChannels.has(String(ch.url || ch.name || '').trim());
@@ -15602,6 +15876,7 @@ function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len 
       var html = '<div class="lang-opt-row' + (curL === -1 ? ' active' : '') + '" data-qa="qual" data-i="-1"><span>Auto (Recommended)</span><span>' + (curL === -1 ? '&#10004;' : '') + '</span></div>';
       if (h && h.levels && h.levels.length) {
         h.levels.forEach(function (lv, i) {
+          if (lv.height > 1080) return;
           var lbl = lv.height ? lv.height + 'p' : Math.round((lv.bitrate || 0) / 1000) + ' kbps';
           html += '<div class="lang-opt-row' + (curL === i ? ' active' : '') + '" data-qa="qual" data-i="' + i + '"><span>' + esc(lbl) + '</span><span>' + (curL === i ? '&#10004;' : '') + '</span></div>';
         });
@@ -15611,7 +15886,7 @@ function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len 
     var dBox = $('displayContainer');
     if (dBox) {
       var curR = typeof displaySettings !== 'undefined' && displaySettings.ratio ? displaySettings.ratio : 'auto';
-      var ratios = [['auto', 'Auto'], ['fit', 'Fit (Original)'], ['full', 'Full (Zoom)'], ['stretch', 'Stretch'], ['169', '16:9'], ['43', '4:3']];
+      var ratios = [['stretch', 'Stretch 16:9']];
       dBox.innerHTML = '<div style="display:grid;grid-template-columns:1fr 1fr;gap:6px;">' + ratios.map(function (_ref) {
         var _ref2 = _slicedToArray(_ref, 2),
           val = _ref2[0],
@@ -15759,13 +16034,9 @@ function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len 
     var fc = $('favChip');
     if (fc && !fc.classList.contains('active')) fc.click();
   };
-  window.openStbSettings = function () {
-    closeAllStbOverlays();
-    var sp = $('settingsPage');
-    if (sp) sp.style.display = 'flex';
-  };
   window.openStbAutoScan = function () {
     closeAllStbOverlays();
+    if ($('dataUsageBtn')) $('dataUsageBtn').click();
     if (typeof window.svScanChannels === 'function') window.svScanChannels();else {
       var _$15;
       (_$15 = $('dataUsageBtn')) === null || _$15 === void 0 ? void 0 : _$15.click();
@@ -15785,7 +16056,7 @@ function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len 
     }).slice(0, 120);
     box.innerHTML = list.length ? list.map(function (c, i) {
       var num = c.svNum || allCh().indexOf(c) + 1 || i + 1;
-      var logo = c.logo ? '<img src="' + esc(c.logo) + '" alt="" style="width:28px;height:20px;object-fit:contain;background:#1B1F28;border-radius:3px;" onerror="this.remove()">' : '';
+      var logo = '<span style="display:inline-flex;align-items:center;justify-content:center;width:30px;height:22px;background:#1B1F28;border-radius:4px;overflow:hidden;flex-shrink:0;">' + stbLogoHtml(c) + '</span>';
       return '<div class="epg-grid-row" data-epg-url="' + esc(c.url) + '" data-epg-name="' + esc(c.name) + '">' + '<div class="epg-cell-ch"><span style="color:#EC7A2B;min-width:34px;">' + num + '</span>' + logo + '<span style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">' + esc(c.name) + '</span></div>' + '<div class="epg-cell-now">' + esc(c.svCat || c.group || 'Live Broadcast') + '</div>' + '<div class="epg-cell-next"><span>' + esc(c.filterLanguage || c.language || 'Live TV') + '</span><span style="color:#EC7A2B;font-size:11px;">WATCH &#9654;</span></div>' + '</div>';
     }).join('') : '<div style="padding:30px;text-align:center;color:#9ea6b5;">No channels loaded. Add a playlist in Settings &rarr; Admin.</div>';
   };
@@ -15867,16 +16138,40 @@ function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len 
       }
     }, _callee, null, [[0, 19]]);
   }));
+  var activeStbTab = 'display';
   (function setupStbSettingsCard() {
     var _$21;
     var sp = $('settingsPage');
     if (!sp) return;
     sp.querySelectorAll('.settings-item').forEach(function (row) {
       var t = (row.textContent || '').trim();
-      if (/Autoplay on Home|Classic TV Guide|Open in External Player|Display & Audio|Sign Out/i.test(t) || row.id === "displaySettingsBtn") {
+      if (/Autoplay on Home|Classic TV Guide|Open in External Player|Display & Audio|Sign Out/i.test(t) || row.id === 'displaySettingsBtn') {
         row.classList.add('stb-nontv-hide');
       }
     });
+    var hdr = sp.querySelector('.settings-header');
+    if (hdr && !$('stbSetTabs')) {
+      var tabs = document.createElement('div');
+      tabs.id = 'stbSetTabs';
+      tabs.className = 'stb-set-tabs';
+      tabs.innerHTML = [['display', '&#128250; Display &amp; OSD'], ['stream', '&#128225; Stream &amp; Channels'], ['sources', '&#128193; Sources &amp; Language'], ['system', '&#9881; Admin &amp; Reset']].map(function (_ref4) {
+        var _ref5 = _slicedToArray(_ref4, 2),
+          id = _ref5[0],
+          lbl = _ref5[1];
+        return '<button type="button" class="stb-set-tab' + (id === activeStbTab ? ' active' : '') + '" data-stb-tab="' + id + '">' + lbl + '</button>';
+      }).join('');
+      hdr.insertAdjacentElement('afterend', tabs);
+      tabs.addEventListener('click', function (e) {
+        var b = e.target.closest('[data-stb-tab]');
+        if (!b) return;
+        activeStbTab = b.dataset.stbTab;
+        tabs.querySelectorAll('.stb-set-tab').forEach(function (x) {
+          return x.classList.toggle('active', x.dataset.stbTab === activeStbTab);
+        });
+        renderStbSettingsCard();
+        syncSettingsTabRows();
+      });
+    }
     var list = sp.querySelector('.settings-list');
     if (list && !$('stbSettingsCard')) {
       var card = document.createElement('div');
@@ -15884,6 +16179,21 @@ function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len 
       card.className = 'stb-settings-card';
       list.insertBefore(card, list.firstChild);
     }
+    window.syncSettingsTabRows = function () {
+      if (!list) return;
+      list.querySelectorAll('.settings-item:not(.stb-nontv-hide)').forEach(function (row) {
+        var txt = (row.textContent || '').trim();
+        var show = false;
+        if (activeStbTab === 'stream') {
+          show = /Low Network|Auto Detect|Scan/i.test(txt);
+        } else if (activeStbTab === 'sources') {
+          show = /Display\/Content Language|My Channels|Data Usage|Playlist/i.test(txt);
+        } else if (activeStbTab === 'system') {
+          show = /Dashboard Manager|Parental|ADMIN/i.test(txt);
+        }
+        row.style.display = show ? 'flex' : 'none';
+      });
+    };
     window.renderStbSettingsCard = function () {
       var card = $('stbSettingsCard');
       if (!card) return;
@@ -15893,9 +16203,21 @@ function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len 
         var active = stbPrefs[key] === val;
         return '<button type="button" class="stb-pref-btn' + (active ? ' active' : '') + '" data-stb-key="' + key + '" data-stb-val="' + esc(String(val)) + '">' + esc(label) + '</button>';
       };
-      card.innerHTML = '<h3>&#128250; DishTV STB Settings</h3>' + '<div class="stb-pref-row">' + '<div class="stb-pref-label"><span>Fullscreen &amp; Hide Toolbar</span><span class="stb-pref-sub">TV immersive mode</span></div>' + '<div class="stb-pref-opts">' + '<button type="button" class="stb-pref-btn' + (isFs ? ' active' : '') + '" data-stb-act="fs">' + (isFs ? 'Exit Fullscreen' : 'Enter Fullscreen Now') + '</button>' + pill('hideToolbar', true, 'Hide Toolbar: ON') + pill('hideToolbar', false, 'Hide Toolbar: OFF') + '</div>' + '</div>' + '<div class="stb-pref-row">' + '<div class="stb-pref-label"><span>Info Banner Timeout</span><span class="stb-pref-sub">OSD auto-hide</span></div>' + '<div class="stb-pref-opts">' + pill('osdTimeout', 3000, '3s') + pill('osdTimeout', 5000, '5s (Default)') + pill('osdTimeout', 10000, '10s') + pill('osdTimeout', 0, 'Always On') + '</div>' + '</div>' + '<div class="stb-pref-row">' + '<div class="stb-pref-label"><span>OSD Transparency</span><span class="stb-pref-sub">Banner &amp; Mini List</span></div>' + '<div class="stb-pref-opts">' + pill('osdAlpha', 1, 'Solid (100%)') + pill('osdAlpha', 0.92, 'Semi (92%)') + pill('osdAlpha', 0.82, 'Glass (82%)') + '</div>' + '</div>' + '<div class="stb-pref-row">' + '<div class="stb-pref-label"><span>Stream Filter &amp; Dead Channels</span><span class="stb-pref-sub">Dead tracked: ' + deadCount + '</span></div>' + '<div class="stb-pref-opts">' + pill('workingOnly', true, 'Working Only: ON') + pill('workingOnly', false, 'Show All') + pill('strictMode', true, 'Strict Mode: ON') + pill('strictMode', false, 'Strict: OFF') + '<button type="button" class="stb-pref-btn" data-stb-act="resetDead">Reset Dead List (' + deadCount + ')</button>' + '</div>' + '</div>' + '<div class="stb-pref-row">' + '<div class="stb-pref-label"><span>Playback &amp; Boot</span><span class="stb-pref-sub">Reconnect &amp; Last Channel</span></div>' + '<div class="stb-pref-opts">' + pill('reconnectRetries', 0, 'Retry: 0') + pill('reconnectRetries', 2, 'Retry: 2') + pill('reconnectRetries', 3, 'Retry: 3') + pill('rememberLastCh', true, 'Resume Last Ch: ON') + pill('rememberLastCh', false, 'Start 1st Ch') + pill('extendedCodec', true, '.ts/HEVC Fix: ON') + pill('extendedCodec', false, 'Standard HLS') + '</div>' + '</div>' + '<div class="stb-pref-row">' + '<div class="stb-pref-label"><span>Preferred Audio Language</span><span class="stb-pref-sub">Auto-select track</span></div>' + '<div class="stb-pref-opts">' + ['Auto', 'Hindi', 'English', 'Marathi', 'Tamil', 'Telugu', 'Bengali', 'Gujarati', 'Punjabi'].map(function (l) {
-        return pill('prefAudioLang', l, l);
-      }).join('') + '</div>' + '</div>' + '<div class="stb-pref-row">' + '<div class="stb-pref-label"><span>Channel Numbering &amp; Categories</span></div>' + '<div class="stb-pref-opts">' + pill('autoNumMode', 'block', 'Category Block (100-900)') + pill('autoNumMode', 'seq', 'Sequential (101, 102...)') + pill('autoMergeCats', true, 'Auto Merge Cats: ON') + pill('autoMergeCats', false, 'Raw Categories') + '</div>' + '</div>' + '<div class="stb-pref-row">' + '<div class="stb-pref-label"><span>STB Maintenance</span></div>' + '<div class="stb-pref-opts">' + '<button type="button" class="stb-pref-btn" data-stb-act="clearRescan">&#9889; Clear Cache &amp; Re-Scan</button>' + '<button type="button" class="stb-pref-btn danger" data-stb-act="factoryReset">&#9888; Factory Reset STB</button>' + '</div>' + '</div>';
+      if (activeStbTab === 'display') {
+        card.style.display = 'block';
+        card.innerHTML = '<h3>&#128250; SanTv Display &amp; OSD</h3>' + '<div class="stb-pref-row">' + '<div class="stb-pref-label"><span>Fullscreen &amp; Hide Toolbar</span><span class="stb-pref-sub">Always TV Fullscreen</span></div>' + '<div class="stb-pref-opts">' + '<button type="button" class="stb-pref-btn' + (isFs ? ' active' : '') + '" data-stb-act="fs">' + (isFs ? 'Exit Fullscreen' : 'Enter Fullscreen Now') + '</button>' + pill('hideToolbar', true, 'Hide Toolbar: ON') + pill('hideToolbar', false, 'Hide Toolbar: OFF') + '</div>' + '</div>' + '<div class="stb-pref-row">' + '<div class="stb-pref-label"><span>Info Banner Timeout</span><span class="stb-pref-sub">OSD auto-hide</span></div>' + '<div class="stb-pref-opts">' + pill('osdTimeout', 3000, '3s') + pill('osdTimeout', 5000, '5s (Default)') + pill('osdTimeout', 10000, '10s') + pill('osdTimeout', 0, 'Always On') + '</div>' + '</div>' + '<div class="stb-pref-row">' + '<div class="stb-pref-label"><span>OSD Transparency</span><span class="stb-pref-sub">Banner &amp; Mini List</span></div>' + '<div class="stb-pref-opts">' + pill('osdAlpha', 1, 'Solid (100%)') + pill('osdAlpha', 0.92, 'Semi (92%)') + pill('osdAlpha', 0.82, 'Glass (82%)') + '</div>' + '</div>' + '<div class="stb-pref-row">' + '<div class="stb-pref-label"><span>Preferred Audio Language</span><span class="stb-pref-sub">Auto-select audio track</span></div>' + '<div class="stb-pref-opts">' + ['Auto', 'Hindi', 'English', 'Marathi', 'Tamil', 'Telugu', 'Bengali', 'Gujarati', 'Punjabi'].map(function (l) {
+          return pill('prefAudioLang', l, l);
+        }).join('') + '</div>' + '</div>';
+      } else if (activeStbTab === 'stream') {
+        card.style.display = 'block';
+        card.innerHTML = '<h3>&#128225; Stream Filter &amp; Channel Rules</h3>' + '<div class="stb-pref-row">' + '<div class="stb-pref-label"><span>Working Channels Only</span><span class="stb-pref-sub">Dead tracked: ' + deadCount + '</span></div>' + '<div class="stb-pref-opts">' + pill('workingOnly', true, 'Working Only: ON') + pill('workingOnly', false, 'Show All') + pill('strictMode', true, 'Strict Mode: ON') + pill('strictMode', false, 'Strict: OFF') + '<button type="button" class="stb-pref-btn" data-stb-act="resetDead">Reset Dead List (' + deadCount + ')</button>' + '</div>' + '</div>' + '<div class="stb-pref-row">' + '<div class="stb-pref-label"><span>Playback &amp; Boot</span><span class="stb-pref-sub">Reconnect &amp; Last Channel</span></div>' + '<div class="stb-pref-opts">' + pill('reconnectRetries', 0, 'Retry: 0') + pill('reconnectRetries', 2, 'Retry: 2') + pill('reconnectRetries', 3, 'Retry: 3') + pill('rememberLastCh', true, 'Resume Last Ch: ON') + pill('rememberLastCh', false, 'Start 1st Ch') + pill('extendedCodec', true, '.ts/HEVC Fix: ON') + pill('extendedCodec', false, 'Standard HLS') + '</div>' + '</div>' + '<div class="stb-pref-row">' + '<div class="stb-pref-label"><span>Channel Numbering &amp; Categories</span></div>' + '<div class="stb-pref-opts">' + pill('autoNumMode', 'block', 'Category Block (100-900)') + pill('autoNumMode', 'seq', 'Sequential (101, 102...)') + pill('autoMergeCats', true, 'Auto Merge Cats: ON') + pill('autoMergeCats', false, 'Raw Categories') + '</div>' + '</div>';
+      } else if (activeStbTab === 'sources') {
+        card.style.display = 'none';
+      } else {
+        card.style.display = 'block';
+        card.innerHTML = '<h3>&#9881; STB Maintenance &amp; Reset</h3>' + '<div class="stb-pref-row">' + '<div class="stb-pref-label"><span>Cache &amp; Factory Reset</span></div>' + '<div class="stb-pref-opts">' + '<button type="button" class="stb-pref-btn" data-stb-act="clearRescan">&#9889; Clear Cache &amp; Re-Scan</button>' + '<button type="button" class="stb-pref-btn danger" data-stb-act="factoryReset">&#9888; Factory Reset STB</button>' + '</div>' + '</div>';
+      }
+      syncSettingsTabRows();
     };
     window.renderStbSettingsCard();
     (_$21 = $('stbSettingsCard')) === null || _$21 === void 0 ? void 0 : _$21.addEventListener('click', function (e) {
@@ -15903,6 +16225,7 @@ function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len 
       if (!b) return;
       var key = b.dataset.stbKey;
       var act = b.dataset.stbAct;
+      var savedIdx = setFocusIdx;
       if (key) {
         var val = b.dataset.stbVal;
         if (val === 'true') val = true;else if (val === 'false') val = false;else if (!isNaN(Number(val)) && val.trim() !== '') val = Number(val);
@@ -15938,7 +16261,7 @@ function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len 
         } catch (_) {}
         if (typeof window.svScanChannels === 'function') window.svScanChannels();else alert('Cache cleared. Reloading channels...');
       } else if (act === 'factoryReset') {
-        if (confirm('Factory Reset STB? Saari DishTV STB preferences aur dead list reset ho jayengi.')) {
+        if (confirm('Factory Reset STB? Saari SanTv preferences aur dead list reset ho jayengi.')) {
           try {
             localStorage.removeItem(STB_PREFS_KEY);
             localStorage.removeItem(STB_DEAD_KEY);
@@ -15949,17 +16272,53 @@ function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len 
           renderStbSettingsCard();
         }
       }
+      setTimeout(function () {
+        var items = getSettingsFocusable(sp);
+        if (items.length) setFocusIdx = setDpadFocus(items, Math.min(savedIdx, items.length - 1));
+      }, 20);
     });
   })();
-  window.openStbPreferences = function () {
-    openStbSettings();
-    if (typeof window.renderStbSettingsCard === 'function') window.renderStbSettingsCard();
-    var card = $('stbSettingsCard');
-    if (card) card.scrollIntoView({
-      behavior: 'smooth',
-      block: 'start'
+  function getSettingsFocusable(root) {
+    if (!root) return [];
+    return _toConsumableArray(root.querySelectorAll('.stb-set-tab, .stb-pref-btn, .settings-item:not(.stb-nontv-hide), .dm-seg button:not([data-s="nav"]), .filter-chip, .back-btn, #dmBack, button:not([disabled])')).filter(function (el) {
+      return el.offsetParent !== null && getComputedStyle(el).display !== 'none';
     });
+  }
+  window.openStbSettings = function () {
+    closeAllStbOverlays();
+    var sp = $('settingsPage');
+    if (sp) {
+      sp.style.display = 'flex';
+      if (typeof window.renderStbSettingsCard === 'function') window.renderStbSettingsCard();
+      setTimeout(function () {
+        var items = getSettingsFocusable(sp);
+        if (items.length) setFocusIdx = setDpadFocus(items, 0);
+      }, 30);
+    }
   };
+  window.openStbPreferences = function () {
+    var _$22;
+    activeStbTab = 'display';
+    (_$22 = $('stbSetTabs')) === null || _$22 === void 0 ? void 0 : _$22.querySelectorAll('.stb-set-tab').forEach(function (x) {
+      return x.classList.toggle('active', x.dataset.stbTab === 'display');
+    });
+    openStbSettings();
+  };
+  var fsAutoTried = false;
+  function tryAutoFsOnce() {
+    if (fsAutoTried || !stbPrefs.hideToolbar) return;
+    fsAutoTried = true;
+    if (!document.fullscreenElement && !document.webkitFullscreenElement) {
+      try {
+        var el = document.documentElement;
+        if (el.requestFullscreen) el.requestFullscreen().catch(function () {});else if (el.webkitRequestFullscreen) el.webkitRequestFullscreen();
+      } catch (_) {}
+    }
+  }
+  document.addEventListener('click', tryAutoFsOnce, {
+    once: true,
+    passive: true
+  });
   var _origPlayForPrefs = window.playChannel;
   if (typeof _origPlayForPrefs === 'function') {
     window.playChannel = function (name, url, time) {
@@ -16007,8 +16366,8 @@ function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len 
     document.body.classList.remove('stb-cursor-hide');
     clearTimeout(cursorTimer);
     cursorTimer = setTimeout(function () {
-      var _$22, _$23, _$24, _$25, _$26;
-      var anyOpen = ((_$22 = $('miniList')) === null || _$22 === void 0 ? void 0 : _$22.classList.contains('show')) || ((_$23 = $('audioLangModal')) === null || _$23 === void 0 ? void 0 : _$23.classList.contains('show')) || ((_$24 = $('menuOverlay')) === null || _$24 === void 0 ? void 0 : _$24.classList.contains('show')) || ((_$25 = $('epgOverlay')) === null || _$25 === void 0 ? void 0 : _$25.classList.contains('show')) || ((_$26 = $('browserCol')) === null || _$26 === void 0 ? void 0 : _$26.classList.contains('stb-open')) || $('settingsPage') && getComputedStyle($('settingsPage')).display !== 'none';
+      var _$23, _$24, _$25, _$26, _$27;
+      var anyOpen = ((_$23 = $('miniList')) === null || _$23 === void 0 ? void 0 : _$23.classList.contains('show')) || ((_$24 = $('audioLangModal')) === null || _$24 === void 0 ? void 0 : _$24.classList.contains('show')) || ((_$25 = $('menuOverlay')) === null || _$25 === void 0 ? void 0 : _$25.classList.contains('show')) || ((_$26 = $('epgOverlay')) === null || _$26 === void 0 ? void 0 : _$26.classList.contains('show')) || ((_$27 = $('browserCol')) === null || _$27 === void 0 ? void 0 : _$27.classList.contains('stb-open')) || $('settingsPage') && getComputedStyle($('settingsPage')).display !== 'none';
       if (!anyOpen) document.body.classList.add('stb-cursor-hide');
     }, 3000);
   }, {
@@ -16051,11 +16410,12 @@ function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len 
     var list = allCh();
     var ch = list.find(function (c) {
       return c.svNum === n;
-    }) || list[n - 1];
+    });
     if (ch && typeof playChannel === 'function') playChannel(ch.name, ch.url, ch.time || 'Live Now');
   }
   document.addEventListener('keydown', function (e) {
-    var _$27, _$28, _$29, _$30, _$31;
+    var _$28, _$29, _$30, _$31, _$32;
+    tryAutoFsOnce();
     var t = e.target;
     if (t && (t.isContentEditable || /INPUT|TEXTAREA|SELECT/.test(t.tagName) && e.key !== 'Escape')) return;
     var k = e.key;
@@ -16066,15 +16426,14 @@ function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len 
       if (typeof window.svToggleFs === 'function') window.svToggleFs();
       return;
     }
-    var activeSettingsPage = ['settingsPage', 'svAdminPage', 'dmPage', 'myChannelsPage', 'dataUsagePage', 'displaySettingsPage', 'contentLangPage', 'svMapPage', 'svProxyPage', 'svSyncPage', 'svContentSourcesPage', 'svCatalogPage', 'svPassGate', 'svParentalDialog', 'svpSheet', 'svpMV', 'svpVoice', 'search-page'].map(function (id) {
+    var subOrder = ['svPassGate', 'svParentalDialog', 'dmPage', 'svAdminPage', 'svContentSourcesPage', 'svCatalogPage', 'svMapPage', 'svProxyPage', 'svSyncPage', 'myChannelsPage', 'dataUsagePage', 'contentLangPage', 'filterPage', 'search-page', 'settingsPage'];
+    var activeSettingsPage = subOrder.map(function (id) {
       return $(id);
     }).find(function (el) {
       return el && getComputedStyle(el).display !== 'none';
     });
     if (activeSettingsPage) {
-      var items = _toConsumableArray(activeSettingsPage.querySelectorAll('.stb-pref-btn, .settings-item:not(.stb-nontv-hide), .filter-chip, .back-btn, button:not([disabled])')).filter(function (el) {
-        return el.offsetParent !== null;
-      });
+      var items = getSettingsFocusable(activeSettingsPage);
       if (k === 'ArrowDown' || k === 'ArrowRight') {
         e.preventDefault();
         e.stopPropagation();
@@ -16092,13 +16451,13 @@ function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len 
       } else if (k === 'Escape' || k === 'Backspace' || k === 'GoBack') {
         e.preventDefault();
         e.stopPropagation();
-        var back = activeSettingsPage.querySelector('.back-btn, #backBtn, [id$="Back"]');
+        var back = activeSettingsPage.querySelector('.back-btn, #backBtn, #dmBack, [id$="Back"]');
         if (back) back.click();else activeSettingsPage.style.display = 'none';
         setFocusIdx = 0;
       }
       return;
     }
-    if ((_$27 = $('miniList')) !== null && _$27 !== void 0 && _$27.classList.contains('show')) {
+    if ((_$28 = $('miniList')) !== null && _$28 !== void 0 && _$28.classList.contains('show')) {
       if (k === 'ArrowDown' || k === 'ChannelDown') {
         e.preventDefault();
         e.stopPropagation();
@@ -16136,7 +16495,7 @@ function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len 
       }
       return;
     }
-    if ((_$28 = $('audioLangModal')) !== null && _$28 !== void 0 && _$28.classList.contains('show')) {
+    if ((_$29 = $('audioLangModal')) !== null && _$29 !== void 0 && _$29.classList.contains('show')) {
       var qaItems = _toConsumableArray($('audioLangModal').querySelectorAll('button, [data-qa]')).filter(function (el) {
         return el.offsetParent !== null;
       });
@@ -16162,7 +16521,7 @@ function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len 
       }
       return;
     }
-    if ((_$29 = $('menuOverlay')) !== null && _$29 !== void 0 && _$29.classList.contains('show')) {
+    if ((_$30 = $('menuOverlay')) !== null && _$30 !== void 0 && _$30.classList.contains('show')) {
       var tiles = _toConsumableArray(document.querySelectorAll('#menuOverlay .menu-tile'));
       if (k === 'ArrowRight') {
         e.preventDefault();
@@ -16175,11 +16534,11 @@ function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len 
       } else if (k === 'ArrowDown') {
         e.preventDefault();
         e.stopPropagation();
-        menuFocusIdx = setDpadFocus(tiles, menuFocusIdx + 3);
+        menuFocusIdx = setDpadFocus(tiles, menuFocusIdx + 4);
       } else if (k === 'ArrowUp') {
         e.preventDefault();
         e.stopPropagation();
-        menuFocusIdx = setDpadFocus(tiles, menuFocusIdx - 3);
+        menuFocusIdx = setDpadFocus(tiles, menuFocusIdx - 4);
       } else if (k === 'Enter' || k === 'OK') {
         e.preventDefault();
         e.stopPropagation();
@@ -16191,7 +16550,7 @@ function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len 
       }
       return;
     }
-    if ((_$30 = $('epgOverlay')) !== null && _$30 !== void 0 && _$30.classList.contains('show')) {
+    if ((_$31 = $('epgOverlay')) !== null && _$31 !== void 0 && _$31.classList.contains('show')) {
       var rows = _toConsumableArray(document.querySelectorAll('#epgListContainer .epg-grid-row[data-epg-url]'));
       if (k === 'ArrowDown') {
         e.preventDefault();
@@ -16230,7 +16589,7 @@ function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len 
       }
       return;
     }
-    if ((_$31 = $('browserCol')) !== null && _$31 !== void 0 && _$31.classList.contains('stb-open')) {
+    if ((_$32 = $('browserCol')) !== null && _$32 !== void 0 && _$32.classList.contains('stb-open')) {
       var chItems = _toConsumableArray(document.querySelectorAll('#channelListContainer .channel-item'));
       if (k === 'ArrowDown') {
         e.preventDefault();
@@ -16254,12 +16613,12 @@ function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len 
     if (k === 'ArrowLeft') {
       e.preventDefault();
       e.stopPropagation();
-      openMiniList();
+      qaFocusIdx = 0;
+      openAudioLangModal();
     } else if (k === 'ArrowRight') {
       e.preventDefault();
       e.stopPropagation();
-      qaFocusIdx = 0;
-      openAudioLangModal();
+      openMiniList();
     } else if (k === 'ArrowUp' || k === 'ChannelUp' || k === 'PageUp') {
       e.preventDefault();
       e.stopPropagation();
@@ -16294,10 +16653,10 @@ function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len 
       }
       showInfoBanner(4000);
     } else if (kl === 'r' || k === 'ColorF0Red') {
-      var _$32;
+      var _$33;
       e.preventDefault();
       e.stopPropagation();
-      (_$32 = $('favChip')) === null || _$32 === void 0 ? void 0 : _$32.click();
+      (_$33 = $('favChip')) === null || _$33 === void 0 ? void 0 : _$33.click();
     } else if (/^[0-9]$/.test(k) && !e.ctrlKey && !e.altKey && !e.metaKey) {
       e.preventDefault();
       e.stopPropagation();
@@ -16315,5 +16674,69 @@ function _arrayLikeToArray(arr, len) { if (len == null || len > arr.length) len 
 })();
 </script>
 
+<style>body.sv-list-open #infoBanner{display:none!important}</style>
+<script>
+(function(){
+  var c=document.getElementById('browserCol');
+  if(!c||!window.MutationObserver)return;
+  function sync(){document.body.classList.toggle('sv-list-open',c.classList.contains('stb-open'));}
+  new MutationObserver(sync).observe(c,{attributes:true,attributeFilter:['class']});
+  sync();
+})();
+</script>
+<script>
+(function(){
+  var URL_IN='https://iptv-org.github.io/iptv/countries/in.m3u';
+  try{
+    var a=getSavedUrls();
+    if(a.indexOf(URL_IN)<0 && !localStorage.getItem('santv_default_in')){
+      a.push(URL_IN);
+      localStorage.setItem('iptv_multi_urls_v1',JSON.stringify(a));
+    }
+    localStorage.setItem('santv_default_in','1');
+    var c=loadChannelsFromCache();
+    if(a.length && (!c||!c.length)) loadPlaylists(a,true,true);
+  }catch(e){}
+})();
+</script>
+<style>
+#mainMenuGrid{display:grid!important;grid-template-columns:repeat(4,1fr)!important;gap:1.4vw!important;width:92vw!important;max-width:none!important;margin:auto}
+#mainMenuGrid .menu-tile{height:30vh;width:auto!important;display:flex!important;flex-direction:column;align-items:center;justify-content:center;border:2px solid #f59a55!important;border-radius:8px!important;background:#9a3d17!important}
+#mainMenuGrid .menu-tile:nth-child(4),#mainMenuGrid .menu-tile:nth-child(5),#mainMenuGrid .menu-tile:nth-child(7){background:#101426!important}
+#mainMenuGrid .menu-tile.dpad-focus,#mainMenuGrid .menu-tile.focused,#mainMenuGrid .menu-tile:focus,#mainMenuGrid .menu-tile:hover{border-color:#ffd089!important;box-shadow:0 0 22px 6px #ff8a1f!important}
+#mainMenuGrid .tile-icon svg{width:9vh;height:9vh}
+#mainMenuGrid .tile-title{font-size:max(12px,2.6vh)!important;color:#fff;text-align:center}
+#inlineVideo{width:100%!important;height:100%!important;object-fit:fill!important}
+</style>
+<script>
+(function(){
+  function fs(){
+    var d=document,el=d.documentElement;
+    if(d.fullscreenElement||d.webkitFullscreenElement)return;
+    var f=el.requestFullscreen||el.webkitRequestFullscreen||el.msRequestFullscreen;
+    if(f){try{var r=f.call(el);if(r&&r['catch'])r['catch'](function(){});}catch(e){}}
+  }
+  document.addEventListener('click',fs,true);
+  document.addEventListener('keydown',function(e){if(e.key!=='Escape')fs();},true);
+  try{applyDisplaySettings();}catch(e){}
+})();
+</script>
+<script>
+function svOpenLock(){
+  closeAllStbOverlays();
+  var d=document.getElementById('svParentalDialog');
+  var rows=document.querySelectorAll('#settingsPage .settings-item');
+  for(var i=0;i<rows.length;i++){
+    if(/parental controls/i.test(rows[i].textContent)){rows[i].click();break;}
+  }
+  setTimeout(function(){var p=document.getElementById('svParentalPin');if(d&&p)p.focus();},100);
+}
+window.addEventListener('keydown',function(e){
+  var d=document.getElementById('svParentalDialog');
+  if(!d||!d.getClientRects().length)return;
+  e.stopImmediatePropagation();
+  if(e.key==='Escape'||e.key==='GoBack'){e.preventDefault();document.getElementById('svParentalCancel').click();}
+},true);
+</script>
 </body>
 </html>
